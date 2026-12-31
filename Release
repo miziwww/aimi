@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 墨声 · 多平台文字转语音插件源
-Date: Thu, 31 Dec 2026 16:02:52 UTC
+Date: Thu, 31 Dec 2026 16:24:45 UTC
 MD5Sum:
- 7e191ef29fae56cc0d237dab2fd32ae7 8666 Packages
- 076ce6d764e902752c1e1876b531b631 2330 Packages.gz
+ 08218fbafbefcac52a6c07756ca87cea 8666 Packages
+ 2a7715bc41ab0c41b606310a4ec403ad 2322 Packages.gz
 SHA1:
- 975c58d629124d68025c2e22b98b7c802c642ac1 8666 Packages
- 78faea26fcbe84ff086b2abb7e76acaa66f65fb6 2330 Packages.gz
+ f0bde351d13e9570fab0d835fd37a48690cccb8e 8666 Packages
+ edb52f606f8d3fd1ce35cefa15109451d1f23e96 2322 Packages.gz
 SHA256:
- 75bb4653e72e921014aa701cbd33c23f58f47fbcc7703158a2bce9707976b936 8666 Packages
- 120c51261b5eef023026bfd96d8f6d60750916c47ffbd7f6a8468cc7b26f0a2c 2330 Packages.gz
+ c2d56674557bc3f39a171831df21ffc02eeeac2676a97d16b84231377e418f08 8666 Packages
+ 2eca6841aa723105cd2321619c02349c818380dae9bf75e58586f6d6eee34531 2322 Packages.gz
