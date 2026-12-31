@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 艾米源 · 陌陌 / Soul / 小红书 文字转语音
-Date: Thu, 31 Dec 2026 16:54:46 UTC
+Date: Thu, 31 Dec 2026 17:21:18 UTC
 MD5Sum:
- 0b4626b674f08a6611fcb3abe627ddb7 6415 Packages
- f042bd2b8b4fa973b24d8681047e69ea 1834 Packages.gz
+ 7ec67ea0e7564b2769fb306e689785ac 6928 Packages
+ f0e41385d88d157955a8b799e4406561 1853 Packages.gz
 SHA1:
- 173c49a42d702bdf9dca8ee24f29142998f1660b 6415 Packages
- d18988c50a570560e32b2edab6d46332dcbfcf35 1834 Packages.gz
+ aca74d3af44b5c445a5fb210be28d150c6ed4049 6928 Packages
+ 480831ad05ff183dddfa307e5f11f0a671e88f02 1853 Packages.gz
 SHA256:
- 1ef6140256b9a84dbd96c427295fab91d75f7b7c3dc2ac761bfbd02548d48cbe 6415 Packages
- b438c1b83d733b2c8ea5a920c876d20f69761991c231bf1967d371957df56fa7 1834 Packages.gz
+ 74f88a20384c45ce6e10d646cf0a9b4fb4775f7937e117bf7224a2ae2559ed29 6928 Packages
+ 5602cfba9c953fece6168352b905e12a116d74f56777ad738bb03ef0edc26cda 1853 Packages.gz
