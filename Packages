@@ -101,7 +101,7 @@ SHA1: 206dec1dc27cebc8ddbfc6678cc826e03385fae6
 SHA256: 90e2d1255e0d746cddd4397527e239044145a0f7aadcca0d3be6ef8f06fda277
 
 Package: icu.iillu.moaudio.local
-Name: 墨钥插件「无根」·净化版
+Name: 墨声 · 陌陌版
 Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于无根越狱。
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
@@ -120,7 +120,7 @@ SHA1: 88b69b69b75239c05c64c1a727c396d866128ccb
 SHA256: 9b84aed02c7a61a8b7c7c532a0ed5a03d4e1e85135310474af9b07e0dfe3e6d7
 
 Package: icu.iillu.moaudio.local
-Name: 墨钥插件「隐根」·净化版
+Name: 墨声 · 陌陌版
 Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于隐根越狱。
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
@@ -139,7 +139,7 @@ SHA1: d48855bcb147b8b6e4e803fd41d9705bd616128b
 SHA256: 2c17fc142a60b65355b339b43d0235ff378c025891a2d5dedae138517a4200b4
 
 Package: icu.iillu.moaudio.local
-Name: 墨钥插件「有根」·净化版
+Name: 墨声 · 陌陌版
 Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于有根越狱。
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
