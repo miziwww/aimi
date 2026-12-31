@@ -1,0 +1,104 @@
+Package: com.moyao.movoice
+Name: 墨声 · 多平台文字转语音
+Description: 面向陌陌 / Soul / 小红书的文字转语音插件：悬浮 TTS 按钮、输入或读取聊天框文字、合成试听；在聊天页按住录音键完成一次录音后，自动把录音文件替换为合成语音，由 App 自身的语音消息通道发出。
+Maintainer: MoVoice
+Author: MoVoice
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm
+Version: 0.1.0
+Installed-Size: 220
+Filename: debs/com.moyao.movoice_0.1.0_iphoneos-arm.deb
+Size: 20416
+MD5sum: 6dad57ee632fedd8a270f3ea1df0aad1
+SHA1: a36317232f5359bd6d826da9b3b822cb148e306c
+SHA256: 0fe48f2e53e480fe462ed4d48e7adf3417d73b81971f7b92759d8ee57235f9a0
+
+Package: com.moyao.movoice
+Name: 墨声 · 多平台文字转语音
+Description: 面向陌陌 / Soul / 小红书的文字转语音插件：悬浮 TTS 按钮、输入或读取聊天框文字、合成试听；在聊天页按住录音键完成一次录音后，自动把录音文件替换为合成语音，由 App 自身的语音消息通道发出。
+Maintainer: MoVoice
+Author: MoVoice
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 220
+Filename: debs/com.moyao.movoice_0.1.0_iphoneos-arm64.deb
+Size: 20500
+MD5sum: b3a32144335c94809e8eb54cd7465dec
+SHA1: 48cce393787970dd6222fdc3c16e8225d324700f
+SHA256: 9ec498a35740e8fdcb9322f2bc9cf18f39601a580e6d3d39e9cedb7b3db1b6c5
+
+Package: com.moyao.movoice
+Name: 墨声 · 多平台文字转语音
+Description: 面向陌陌 / Soul / 小红书的文字转语音插件：悬浮 TTS 按钮、输入或读取聊天框文字、合成试听；在聊天页按住录音键完成一次录音后，自动把录音文件替换为合成语音，由 App 自身的语音消息通道发出。
+Maintainer: MoVoice
+Author: MoVoice
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Installed-Size: 220
+Filename: debs/com.moyao.movoice_0.1.0_iphoneos-arm64e.deb
+Size: 20434
+MD5sum: 4160858ace20a164c94bc575afea488d
+SHA1: 6adf355e71a309cd890dcd3019301900f974beba
+SHA256: 8f686f2a73e9630bed5c8b59ede01100c0a1656ab8c4c73a962fdc7b9cb7873d
+
+Package: icu.iillu.moaudio.local
+Name: 墨钥插件「无根」·净化版
+Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于无根越狱。
+ 已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
+Maintainer: MoAudio
+Author: MoAudio
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
+Conflicts: com.momo.api-lite, com.mochat.tweak
+Icon: https://moaiios.vip/assets/brand-icon.png
+Architecture: iphoneos-arm64
+Version: 1.0.15-clean1
+Installed-Size: 1824
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64_rootless.deb
+Size: 464406
+MD5sum: 638230ce7cf2f2550ec84097b90dfd89
+SHA1: 88b69b69b75239c05c64c1a727c396d866128ccb
+SHA256: 9b84aed02c7a61a8b7c7c532a0ed5a03d4e1e85135310474af9b07e0dfe3e6d7
+
+Package: icu.iillu.moaudio.local
+Name: 墨钥插件「隐根」·净化版
+Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于隐根越狱。
+ 已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
+Maintainer: MoAudio
+Author: MoAudio
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
+Conflicts: com.momo.api-lite, com.mochat.tweak
+Icon: https://moaiios.vip/assets/brand-icon.png
+Architecture: iphoneos-arm64e
+Version: 1.0.15-clean1
+Installed-Size: 1856
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64e_roothide.deb
+Size: 466302
+MD5sum: 707542be632a6330b65c3e6949badc3e
+SHA1: d48855bcb147b8b6e4e803fd41d9705bd616128b
+SHA256: 2c17fc142a60b65355b339b43d0235ff378c025891a2d5dedae138517a4200b4
+
+Package: icu.iillu.moaudio.local
+Name: 墨钥插件「有根」·净化版
+Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于有根越狱。
+ 已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
+Maintainer: MoAudio
+Author: MoAudio
+Section: Tweaks
+Depends: firmware (>= 13.0), mobilesubstrate | ellekit, curl
+Conflicts: com.momo.api-lite, com.mochat.tweak
+Icon: https://moaiios.vip/assets/brand-icon.png
+Architecture: iphoneos-arm
+Version: 1.0.15-clean1
+Installed-Size: 1856
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm_rootful.deb
+Size: 469810
+MD5sum: fe40bdf175ac51160d02d34064ffce53
+SHA1: a4467ba0dffc81e66ac3f79e792e1095f4d99c1f
+SHA256: 57098386fbf6248c21d7aadecc504dc8c3e931df1c72b428d0073b6666f78c31
