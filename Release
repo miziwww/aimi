@@ -1,18 +1,18 @@
-Origin: 墨声源
-Label: 墨声源
+Origin: 艾米源
+Label: 艾米源
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 墨声 · 多平台文字转语音插件源
-Date: Thu, 31 Dec 2026 16:24:45 UTC
+Description: 艾米源 · 陌陌 / Soul / 小红书 文字转语音
+Date: Thu, 31 Dec 2026 16:54:46 UTC
 MD5Sum:
- 08218fbafbefcac52a6c07756ca87cea 8666 Packages
- 2a7715bc41ab0c41b606310a4ec403ad 2322 Packages.gz
+ 0b4626b674f08a6611fcb3abe627ddb7 6415 Packages
+ f042bd2b8b4fa973b24d8681047e69ea 1834 Packages.gz
 SHA1:
- f0bde351d13e9570fab0d835fd37a48690cccb8e 8666 Packages
- edb52f606f8d3fd1ce35cefa15109451d1f23e96 2322 Packages.gz
+ 173c49a42d702bdf9dca8ee24f29142998f1660b 6415 Packages
+ d18988c50a570560e32b2edab6d46332dcbfcf35 1834 Packages.gz
 SHA256:
- c2d56674557bc3f39a171831df21ffc02eeeac2676a97d16b84231377e418f08 8666 Packages
- 2eca6841aa723105cd2321619c02349c818380dae9bf75e58586f6d6eee34531 2322 Packages.gz
+ 1ef6140256b9a84dbd96c427295fab91d75f7b7c3dc2ac761bfbd02548d48cbe 6415 Packages
+ b438c1b83d733b2c8ea5a920c876d20f69761991c231bf1967d371957df56fa7 1834 Packages.gz
