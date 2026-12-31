@@ -57,10 +57,10 @@ Architecture: iphoneos-arm
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm.deb
-Size: 20478
-MD5sum: edc580aca4eac09aab61f1fbc1a49a97
-SHA1: f648a7d831a29f068f5da08b2fea121380234020
-SHA256: 8b6b96cfa9112c9dbf09fb5ab1c1e9b2cbc17b95ddfc9ec10d80b509bc21e0fc
+Size: 21928
+MD5sum: 94daf463e353170ab7d746e0fcd9148e
+SHA1: e14a5a48cf9df31b26f0800ced1d7beb4c807296
+SHA256: 84f2c0815296234300ba4d95dbe6a4bdf29b3c24ada9d807afb7c99cbe8e6b11
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -73,10 +73,10 @@ Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64.deb
-Size: 20586
-MD5sum: 01f1b74ab457a6d353d50e291d6f1a61
-SHA1: 95a4c042ceb8e2280a62cf8b7af1d14d24ba7abb
-SHA256: bbc3a07bd89c21ac5345c6ac5ac4cfca18267554a96d65c8d6c487de55736b59
+Size: 22034
+MD5sum: 435dd769a4686b7f9e45f60b24d22a07
+SHA1: b300ca97ea935e1b85d41c4d5d07ddff4a569eb8
+SHA256: a6bed822cc9216d784cad28b36f29d8d6cce9d89e1d4369f1a6d67d4645fd1c2
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -89,10 +89,10 @@ Architecture: iphoneos-arm64e
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64e.deb
-Size: 20492
-MD5sum: 958dd9c657c2e5c443036ca376ed0804
-SHA1: 034e5fa7beec6b8678fed5db21bea4257356caeb
-SHA256: b5d8b77a55e0f52727cf07ad98f6140274dc8fd1ffb016fb4cb5f552f21a536f
+Size: 21920
+MD5sum: c5d1c46499faa972aa405c2c0df0c61a
+SHA1: 2776c0c7115f449d9550208893667804f2b45050
+SHA256: b5c914e4fad70f31bef12bd25005e7597a605806617990e3e5a29e96a7555560
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -105,10 +105,10 @@ Architecture: iphoneos-arm
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm.deb
-Size: 19914
-MD5sum: e125db2ec06165922e5f45c8dbecc395
-SHA1: 878438e70603bf7affcea56859ff036eab40d00e
-SHA256: 836ac01d55dcf3fc4aafad78ee85258aa26a1a785591b338694050d2e93049f1
+Size: 21348
+MD5sum: 6b9197fa443fc5818bb159811abdfaa6
+SHA1: a7a1b5c7a6d72253eb23508dd2c51f90ed7a14eb
+SHA256: 16ce3f38f2b1195ebd0fd8745214f013c5e162ffd807df9bd60104880d2989d0
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -121,10 +121,10 @@ Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64.deb
-Size: 20022
-MD5sum: b124002d44b60514d469a27f4e2e1107
-SHA1: b1ba9f2f73f48e9fe7327e78a4f3dc9e14ae1b43
-SHA256: 05078f1d82762d4f746aa166357d754a698c0c90778a7585f183c75aac1685b9
+Size: 21434
+MD5sum: e209bd9d9f815300eba24d929c1038de
+SHA1: d1e5d21d17bbed33d220eea7f7e1bf2c2ed096c2
+SHA256: 19b54b74e61885df532a70d8f934a32e85d4fa83cea5df5b87db05f94144add8
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -137,10 +137,10 @@ Architecture: iphoneos-arm64e
 Version: 0.1.0
 Installed-Size: 220
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64e.deb
-Size: 19934
-MD5sum: 61aa3a722fd7b4a7b03f5e5c24df00aa
-SHA1: e04cad3bb058be5d074428a507a7862670236f8b
-SHA256: faa12d0b3b591c6b56b694d43a21dd3693abd3ce4a415be0f926d4f304188b51
+Size: 21360
+MD5sum: 776f32a097d8d53ddd64d66820f943ba
+SHA1: 206dec1dc27cebc8ddbfc6678cc826e03385fae6
+SHA256: 90e2d1255e0d746cddd4397527e239044145a0f7aadcca0d3be6ef8f06fda277
 
 Package: icu.iillu.moaudio.local
 Name: 墨钥插件「无根」·净化版
