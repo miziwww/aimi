@@ -6,14 +6,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.0
-Installed-Size: 220
+Version: 0.1.3
+Installed-Size: 224
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm.deb
-Size: 21928
-MD5sum: 94daf463e353170ab7d746e0fcd9148e
-SHA1: e14a5a48cf9df31b26f0800ced1d7beb4c807296
-SHA256: 84f2c0815296234300ba4d95dbe6a4bdf29b3c24ada9d807afb7c99cbe8e6b11
+Filename: debs/com.moyao.soulvoice_0.1.3_iphoneos-arm.deb
+Size: 24602
+MD5sum: 4cc3d752dddca34cf631f356a762823f
+SHA1: 20f1968b39ef7fa4c597d7e88826457c62aff38a
+SHA256: b54da4046ec1e03ae8c0170ba45cf376f8185b5a5243470666b9995af1f1fd29
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -23,14 +23,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.0
-Installed-Size: 220
+Version: 0.1.3
+Installed-Size: 224
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64.deb
-Size: 22034
-MD5sum: 435dd769a4686b7f9e45f60b24d22a07
-SHA1: b300ca97ea935e1b85d41c4d5d07ddff4a569eb8
-SHA256: a6bed822cc9216d784cad28b36f29d8d6cce9d89e1d4369f1a6d67d4645fd1c2
+Filename: debs/com.moyao.soulvoice_0.1.3_iphoneos-arm64.deb
+Size: 24712
+MD5sum: 4f1e70af424332d15c3bc1aaee1f1e1e
+SHA1: 772717e77f5557014b73a023f003546eae58a99f
+SHA256: 4cd790ed41a40320d730bcb5a80199cc314b3aed40556e08357756ac20e87c36
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -40,14 +40,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.0
-Installed-Size: 220
+Version: 0.1.3
+Installed-Size: 224
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64e.deb
-Size: 21920
-MD5sum: c5d1c46499faa972aa405c2c0df0c61a
-SHA1: 2776c0c7115f449d9550208893667804f2b45050
-SHA256: b5c914e4fad70f31bef12bd25005e7597a605806617990e3e5a29e96a7555560
+Filename: debs/com.moyao.soulvoice_0.1.3_iphoneos-arm64e.deb
+Size: 24572
+MD5sum: d590d6be279a7f1ab3dc0b62a4de5add
+SHA1: 80b35b5175a54bff1fe0640e2769d8cb9d6d655b
+SHA256: caec2a3bda88269b27baabac2f295a387eea9af14599f5a60193aecb92401406
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -57,14 +57,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.0
+Version: 0.1.2
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm.deb
-Size: 21348
-MD5sum: 6b9197fa443fc5818bb159811abdfaa6
-SHA1: a7a1b5c7a6d72253eb23508dd2c51f90ed7a14eb
-SHA256: 16ce3f38f2b1195ebd0fd8745214f013c5e162ffd807df9bd60104880d2989d0
+Filename: debs/com.moyao.xhsvoice_0.1.2_iphoneos-arm.deb
+Size: 23848
+MD5sum: d23599f1bb5cba227be36cb92cff524d
+SHA1: 030f2579b445ee69bb86f159b366edff0737ee99
+SHA256: ef1002589ade73a5b03a56dcec11f87394f1dad290ff6df19088a81d00ac28d5
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -74,14 +74,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.0
+Version: 0.1.2
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64.deb
-Size: 21434
-MD5sum: e209bd9d9f815300eba24d929c1038de
-SHA1: d1e5d21d17bbed33d220eea7f7e1bf2c2ed096c2
-SHA256: 19b54b74e61885df532a70d8f934a32e85d4fa83cea5df5b87db05f94144add8
+Filename: debs/com.moyao.xhsvoice_0.1.2_iphoneos-arm64.deb
+Size: 24004
+MD5sum: 8a3626e66b29162608c6b213062a1479
+SHA1: d9f477e373d5f66e72de18eb414579c4bc84c78b
+SHA256: 0960507496659c315a4258e9ddb5642238b09c3d2740f5a6c6400b72a724c58b
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -91,14 +91,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.0
+Version: 0.1.2
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64e.deb
-Size: 21360
-MD5sum: 776f32a097d8d53ddd64d66820f943ba
-SHA1: 206dec1dc27cebc8ddbfc6678cc826e03385fae6
-SHA256: 90e2d1255e0d746cddd4397527e239044145a0f7aadcca0d3be6ef8f06fda277
+Filename: debs/com.moyao.xhsvoice_0.1.2_iphoneos-arm64e.deb
+Size: 23982
+MD5sum: e04fdbea0267cdbf69892888c3ccb175
+SHA1: 4ab025d108b6065bd89637330e9a1abfb9f67969
+SHA256: 4b38f6fc3b86dc088603b42c7f856d07ac1e5f1edd4256d678bc4d0654bb98f4
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
