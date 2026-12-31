@@ -8,6 +8,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm.deb
 Size: 21928
 MD5sum: 94daf463e353170ab7d746e0fcd9148e
@@ -24,6 +25,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64.deb
 Size: 22034
 MD5sum: 435dd769a4686b7f9e45f60b24d22a07
@@ -40,6 +42,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.0_iphoneos-arm64e.deb
 Size: 21920
 MD5sum: c5d1c46499faa972aa405c2c0df0c61a
@@ -56,6 +59,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm.deb
 Size: 21348
 MD5sum: 6b9197fa443fc5818bb159811abdfaa6
@@ -72,6 +76,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64.deb
 Size: 21434
 MD5sum: e209bd9d9f815300eba24d929c1038de
@@ -88,6 +93,7 @@ Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
 Version: 0.1.0
 Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.xhsvoice_0.1.0_iphoneos-arm64e.deb
 Size: 21360
 MD5sum: 776f32a097d8d53ddd64d66820f943ba
@@ -103,10 +109,10 @@ Author: MoAudio
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
-Icon: https://moaiios.vip/assets/brand-icon.png
 Architecture: iphoneos-arm64
 Version: 1.0.15-clean1
 Installed-Size: 1824
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64_rootless.deb
 Size: 464406
 MD5sum: 638230ce7cf2f2550ec84097b90dfd89
@@ -122,10 +128,10 @@ Author: MoAudio
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
-Icon: https://moaiios.vip/assets/brand-icon.png
 Architecture: iphoneos-arm64e
 Version: 1.0.15-clean1
 Installed-Size: 1856
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64e_roothide.deb
 Size: 466302
 MD5sum: 707542be632a6330b65c3e6949badc3e
@@ -141,10 +147,10 @@ Author: MoAudio
 Section: Tweaks
 Depends: firmware (>= 13.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
-Icon: https://moaiios.vip/assets/brand-icon.png
 Architecture: iphoneos-arm
 Version: 1.0.15-clean1
 Installed-Size: 1856
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm_rootful.deb
 Size: 469810
 MD5sum: fe40bdf175ac51160d02d34064ffce53
