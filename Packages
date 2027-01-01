@@ -3,7 +3,7 @@ Name: 墨声 · Soul版
 Description: Soul（com.soulapp.cn）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走 Soul 自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
 Version: 0.1.19
@@ -20,7 +20,7 @@ Name: 墨声 · Soul版
 Description: Soul（com.soulapp.cn）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走 Soul 自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
 Version: 0.1.19
@@ -37,7 +37,7 @@ Name: 墨声 · Soul版
 Description: Soul（com.soulapp.cn）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走 Soul 自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
 Version: 0.1.19
@@ -54,7 +54,7 @@ Name: 墨声 · 小红书版
 Description: 小红书（com.xingin.discover）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走小红书自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
 Version: 0.1.16
@@ -71,7 +71,7 @@ Name: 墨声 · 小红书版
 Description: 小红书（com.xingin.discover）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走小红书自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
 Version: 0.1.16
@@ -88,7 +88,7 @@ Name: 墨声 · 小红书版
 Description: 小红书（com.xingin.discover）专属文字转语音插件：悬浮 TTS 面板、试听、合成后替换 App 发送的语音文件（走小红书自己的上传/发送链路）。
 Maintainer: MoVoice
 Author: MoVoice
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
 Version: 0.1.16
@@ -100,13 +100,74 @@ MD5sum: 7e172109d5835ea74a1b26af28097780
 SHA1: 1a1f31bfda97ab88b5621296898196b139c81383
 SHA256: 027da28e5e44eed3cf96a96c4b68aac851d1bf2b8ea45fe95eca23ceb2bf4d6d
 
+Package: com.sanjianke.wanji
+Name: 三剑客玩机
+Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Maintainer: 三剑客
+Author: 三剑客
+Section: 三剑客改机
+Depends: firmware (>= 12.0), mobilesubstrate
+Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
+Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
+Provides: com.doubao.fakeloc.latest
+Architecture: iphoneos-arm
+Version: 2.8.43
+Installed-Size: 7638
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm.deb
+Size: 2920924
+MD5sum: a7dfe113ab7b8661fec514742103236b
+SHA1: c809ae6fb9d8007f2283346267ff66ee27b226b3
+SHA256: 40f818b4ec7d6012983763eef73ea6b2fc5bc9d5fa2e8701b5944aba516028c1
+
+Package: com.sanjianke.wanji
+Name: 三剑客玩机
+Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Maintainer: 三剑客
+Author: 三剑客
+Section: 三剑客改机
+Depends: firmware (>= 12.0), mobilesubstrate
+Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
+Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
+Provides: com.doubao.fakeloc.latest
+Architecture: iphoneos-arm64
+Version: 2.8.43
+Installed-Size: 7564
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64.deb
+Size: 2911080
+MD5sum: cb495895501e5badd5860720bcdfacb4
+SHA1: 377d2b2a727a101af2be499eb31cf534daa0f363
+SHA256: 87778a387f3c49ff686b92a370316737952e9030093728654e0c15f6811b391b
+
+Package: com.sanjianke.wanji
+Name: 三剑客玩机
+Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Maintainer: 三剑客
+Author: 三剑客
+Section: 三剑客改机
+Depends: firmware (>= 12.0), mobilesubstrate
+Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
+Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
+Provides: com.doubao.fakeloc.latest
+Architecture: iphoneos-arm64e
+Version: 2.8.43
+Installed-Size: 7549
+Pre-Depends: rootless-compat(>= 0.9)
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64e.deb
+Size: 2931116
+MD5sum: a116f192096e74498e82644925338e2a
+SHA1: d4b2ae6a873c04c822542713f153538644251532
+SHA256: 3c37ae61f24b7708a1d6052d7b3fa49a3b60cbbf487047bc37428719c8c85c65
+
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
 Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和语音保存。适用于无根越狱。
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
 Author: MoAudio
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm64
@@ -125,7 +186,7 @@ Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和�
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
 Author: MoAudio
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm64e
@@ -144,7 +205,7 @@ Description: 墨钥陌陌语音插件，支持文字转语音、音色选择和�
  已移除作者联系方式（QQ/Telegram/广告），并移除后端强制停用校验；保留原功能。
 Maintainer: MoAudio
 Author: MoAudio
-Section: Tweaks
+Section: 三剑客语音
 Depends: firmware (>= 13.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm
