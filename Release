@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 三剑客玩机 · 三剑客改机 / 三剑客语音（陌陌 / Soul / 小红书） · 联系方式 QQ：909211005
-Date: Fri, 01 Jan 2027 14:37:13 UTC
+Date: Fri, 01 Jan 2027 15:05:22 UTC
 MD5Sum:
- ea74bd2b20c22792f8a6c70f204039cf 10503 Packages
- 0dc89be359aa389a726c647c557cb693 2548 Packages.gz
+ acc5e67c67ea7c828b660bbed8dde3e1 10503 Packages
+ f1f413733a8b1290b2efa56b6f4f4a48 2545 Packages.gz
 SHA1:
- 9c30058a27988d46461d0464e141f15f4988dd99 10503 Packages
- 0bc1aa03df9c04099dd04aeed30e5acd944fcdd6 2548 Packages.gz
+ a1cd828440799ec6cf92ea6ecfd72c4ab68eb48e 10503 Packages
+ d09d2cf87d98902332ecb1ea7b85cdbc889e727e 2545 Packages.gz
 SHA256:
- 416c3b6480138b89118707b9382c5bbc839adfe1cbd7985da0f9cd86f7438584 10503 Packages
- 40a644e20905e3d820883af1a7064c285660396289a4b9045b211d630cac046e 2548 Packages.gz
+ 76a72da83cbc0c3df3b1b9883457a0ada4d8d2f0e60057cc83917a3ef4f5d718 10503 Packages
+ 79cee94f3c2318056cdcd86f17c2db08c6c80e1afafc3a8bb3b9f5275f364d68 2545 Packages.gz
