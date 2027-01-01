@@ -1,18 +1,18 @@
-Origin: 艾米源
-Label: 艾米源
+Origin: 三剑客玩机
+Label: 三剑客玩机
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 艾米源 · 陌陌 / Soul / 小红书 文字转语音
-Date: Fri, 01 Jan 2027 11:24:51 UTC
+Description: 三剑客玩机 · 陌陌 / Soul / 小红书 文字转语音 · 联系方式 QQ：909211005
+Date: Fri, 01 Jan 2027 11:45:45 UTC
 MD5Sum:
- 4757a590749121fcd2ac0c0e151b1243 6892 Packages
- 740ae661013f49570fb6b5faba65d408 1852 Packages.gz
+ be526a256b44c19eabe32ffb04a256f3 6937 Packages
+ d2fc8a242c904c2d7b57ae15c5b23804 1855 Packages.gz
 SHA1:
- 7ebc716b89df33e798512cb58e4c5065557b216f 6892 Packages
- c1cfdde58ba041c3a2a0d735f71897a9b48cb95c 1852 Packages.gz
+ 1cd8fcd308a44c66ef12d78735aaa11ea8cf2b20 6937 Packages
+ fdcc31eb870bbd1a4f7888eeaafee4238d8938d3 1855 Packages.gz
 SHA256:
- 598585ec389ee6112991c0b089d9bf0920074f2be7da59eaca449a70440afcec 6892 Packages
- 7749420fe518e0bfd4c6f0b8107356146fcc20f66e331d2bc923e59fe3c5d816 1852 Packages.gz
+ c9e169cdfa13abfe3665afce0bb8dc02d3e6dcd6a75e47afb94f806d726598e4 6937 Packages
+ 19265e32f9adfe526e0b54243d5ab3da293597a8bcf744f5594cf8928b6e8409 1855 Packages.gz
