@@ -111,14 +111,14 @@ Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm
-Version: 2.8.43.2
+Version: 2.8.43.3
 Installed-Size: 7638
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.2_iphoneos-arm.deb
-Size: 2923080
-MD5sum: e1b02319c874befec1f8ab02b6c5f47a
-SHA1: d52b98d4aa03edfd4eddf6ffa06c0e349b55f134
-SHA256: 2f819d9f2504c20b99f9caa64788819774471ddc3a415fc5d43e0c1cb2323aea
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.3_iphoneos-arm.deb
+Size: 2920204
+MD5sum: 68575df124b9b66ad4f9fb18deb19db5
+SHA1: 6d9b28447ce3792a19f023cd2b14bae7de40049c
+SHA256: 32f37f1ce799950773c6c80cf9c82f813848dc347668fcc4c946377335b3c761
 
 Package: com.sanjianke.wanji
 Name: 三剑客玩机
@@ -131,14 +131,14 @@ Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm64
-Version: 2.8.43.2
+Version: 2.8.43.3
 Installed-Size: 7564
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.2_iphoneos-arm64.deb
-Size: 2914816
-MD5sum: 9b372090ef87570ba3df1d48abfe2d39
-SHA1: b2c00178995c7fb584a109ebc846f6a9e16eaa8e
-SHA256: b3ac5787f6dca658532140f0516c3166d5bfa119bf3b9fa94cf94d28edcd6e64
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.3_iphoneos-arm64.deb
+Size: 2913104
+MD5sum: a188a06588a64e709873b5a5b241f4a8
+SHA1: 23e4d059d60560fd0f67d79b13c3a88c68edb201
+SHA256: aca08e4f848ae902fc89adb98dfac8b9b2a7c2aaac98847a3a0adfb4fd098354
 
 Package: com.sanjianke.wanji
 Name: 三剑客玩机
@@ -151,15 +151,15 @@ Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm64e
-Version: 2.8.43.2
+Version: 2.8.43.3
 Installed-Size: 7549
 Pre-Depends: rootless-compat(>= 0.9)
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.2_iphoneos-arm64e.deb
-Size: 2926892
-MD5sum: 6f4afb5ca219466d59fd9b44f79831d5
-SHA1: 9b94979569139c1e72e23c79d3b98d1b086594e3
-SHA256: e0c3cdfb9bc89569c3ed64c63595efb6a8937898991633158dff087fabbe4f1c
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.3_iphoneos-arm64e.deb
+Size: 2924392
+MD5sum: 404e1c48b910e47c3d1208381a20e767
+SHA1: 02c9a60973b9bb22cc4120b900c2c9a49aba7482
+SHA256: f725dd4f4d43c92a09f2eef1409e41ac4d9604399fd4debb467cc37a6f067ce2
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
