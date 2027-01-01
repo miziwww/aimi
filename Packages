@@ -10,10 +10,10 @@ Version: 0.1.12
 Installed-Size: 384
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.12_iphoneos-arm.deb
-Size: 69044
-MD5sum: a00de5511a57bd45cfb46f0515f93b57
-SHA1: c0c8250757f5a30631a5281b59fd12761565113f
-SHA256: 9cd654af96760f1a60ceb3c71d7427cdd967b83a21d869f69816048ba6b44422
+Size: 69262
+MD5sum: 40328c8c1a798636973c96af584b89e4
+SHA1: 194324285ceff8be3d82843360283b9ea8702ca3
+SHA256: 0884e824b2b6d3389234e821f405a75832b621aa4004fc7d1e8476f31be20789
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -27,10 +27,10 @@ Version: 0.1.12
 Installed-Size: 384
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.12_iphoneos-arm64.deb
-Size: 69134
-MD5sum: 0f2895e322914ade45adc6ff246f9c4b
-SHA1: dab9c85e1a54d966563c9e6bef9e7485f99d4269
-SHA256: 9acb65a874ee8ca96579c4314de75d53a22156183fad21b7b00e48f69482845a
+Size: 68922
+MD5sum: c3be8882c8eb350a8dd7a26b91497e64
+SHA1: 6c14bd6d83b0c53a797bc8b28643e7503a336b3c
+SHA256: d7acbe637deff0589d86ac93e00515fa567929db0db2d741f16ec39eea57c95b
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -44,10 +44,10 @@ Version: 0.1.12
 Installed-Size: 384
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
 Filename: debs/com.moyao.soulvoice_0.1.12_iphoneos-arm64e.deb
-Size: 69100
-MD5sum: f8d57f2a6344c3af22aa3814163efd50
-SHA1: 4ebdf7a2d6160403d4ebcb0db7b9c3e5e2c68401
-SHA256: 6aceea7e7957c8faaf242ad90b0b7f361410c45f337d114cd71adb0c555d89f0
+Size: 69288
+MD5sum: 235654742a5d4f6d03d03de30a0bd79f
+SHA1: ff890cb67801b441308e8d3672598752393d77a4
+SHA256: 241ff72081fea66c85983f838b57565b8234423aba0dc7a03c01b12f0bc9e0a9
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -57,14 +57,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.13
-Installed-Size: 384
+Version: 0.1.15
+Installed-Size: 388
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.13_iphoneos-arm.deb
-Size: 71128
-MD5sum: 5c776c6f239d52c551596f951bdfa93e
-SHA1: cb252b1bdb433619ab3239eab20e953eadfe56da
-SHA256: 261c80a0f23ed3829a364fd6233b19b48684b0430eb8d0e14ddcfbf1ecdbf509
+Filename: debs/com.moyao.xhsvoice_0.1.15_iphoneos-arm.deb
+Size: 75124
+MD5sum: 3589de4e2e24d914e6b57f3724218ae1
+SHA1: 7ccd3bcf47e0c78fba8ada42feb8b8bc5e04c111
+SHA256: 151cbf5cd41d7f232457f4d1955dc53333c0f284642796656eb5b738f6704bf9
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -74,14 +74,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.13
-Installed-Size: 384
+Version: 0.1.15
+Installed-Size: 388
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.13_iphoneos-arm64.deb
-Size: 71110
-MD5sum: e5b29934fd1dc8c031dc7858b62c1f13
-SHA1: d2c73a0943193f975416de106999d00d40565371
-SHA256: 549bc2d465913197522d65b3c475f05be6e514c79cefaa94c82dc78a00f5f1f2
+Filename: debs/com.moyao.xhsvoice_0.1.15_iphoneos-arm64.deb
+Size: 74872
+MD5sum: bd398d92e315830e34d4904f5d206c09
+SHA1: 5bc662e9bd8124948cdbe5b6bffca260910d719f
+SHA256: 05c6de1f1b5ad8fdb8aad198e4e05118b1e1ba2a51f7193baef47d170b7f0dc6
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -91,14 +91,14 @@ Author: MoVoice
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.13
-Installed-Size: 384
+Version: 0.1.15
+Installed-Size: 388
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.13_iphoneos-arm64e.deb
-Size: 70838
-MD5sum: 36beb7f174f774044e574c7853786ef0
-SHA1: 786205eeeb50f62bff45c0fa12e7de64425b34f6
-SHA256: d1daf25671e37191d6e00d41156f76c7e01608d213224eb4e31f434469b57207
+Filename: debs/com.moyao.xhsvoice_0.1.15_iphoneos-arm64e.deb
+Size: 75144
+MD5sum: 79e001278f3ba7547b2ab3fe3c8ee8e7
+SHA1: c75534537c04e6841333d845ddba1bea0c3af013
+SHA256: fb8569476d4ab1551bc3978bd365db00c025685eede6a22ff154a32ac3863e1f
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
