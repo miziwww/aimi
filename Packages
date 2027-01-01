@@ -101,7 +101,7 @@ SHA1: 786cd24252e78c78bc4f92b9c0191af57351ba40
 SHA256: 3b182a30dda2088eec3028588eeed23e0d044635b5529c27f3d23d8ed05bf5d5
 
 Package: com.sanjianke.momogate
-Name: 墨声 · 陌陌版授权
+Name: Rrbukw
 Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
@@ -118,7 +118,7 @@ SHA1: 4710c9acfa7810496a9c5e247073cab9926032b5
 SHA256: cb1b17792cefbbec535cc1efb7be91957cfb0cb810c8130a656787e95710f61b
 
 Package: com.sanjianke.momogate
-Name: 墨声 · 陌陌版授权
+Name: Rrbukw
 Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
@@ -135,7 +135,7 @@ SHA1: 87a9c2fd89f6f8468dd19bdb3f806d8e614a8156
 SHA256: 2f755f0a741f6835c00a0a423653329eafa9cbaa5a3bc5f056f0b7ecf6abad84
 
 Package: com.sanjianke.momogate
-Name: 墨声 · 陌陌版授权
+Name: Rrbukw
 Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
@@ -213,7 +213,7 @@ SHA1: 584ffdc85d36570030b941eb50be5ce3981ff261
 SHA256: c69e64383bafd5eca2eb980bcc77dd1e27ad792c1ac42089b3b34867045b6a5e
 
 Package: com.sanjianke.wanjigate
-Name: 三剑客改机 · 卡密授权
+Name: Zroani
 Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
@@ -230,7 +230,7 @@ SHA1: c6af50bb6564e9de061d4537157cff5a1917b793
 SHA256: 888baa90ec59beb965e96039bd0616b5b74c2753c1eb4dc3e4d87fa9c7649c81
 
 Package: com.sanjianke.wanjigate
-Name: 三剑客改机 · 卡密授权
+Name: Zroani
 Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
@@ -247,7 +247,7 @@ SHA1: 2e96baea8384584c3d33750615a239ed34d37a56
 SHA256: de1c58e3df9b08205064f9bba0b2122fc913d2bbe485cb1c0209deeb737d95b6
 
 Package: com.sanjianke.wanjigate
-Name: 三剑客改机 · 卡密授权
+Name: Zroani
 Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
