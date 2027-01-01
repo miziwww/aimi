@@ -114,7 +114,7 @@ Architecture: iphoneos-arm
 Version: 2.8.43
 Installed-Size: 7638
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm.deb
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43_iphoneos-arm.deb
 Size: 2920924
 MD5sum: a7dfe113ab7b8661fec514742103236b
 SHA1: c809ae6fb9d8007f2283346267ff66ee27b226b3
@@ -134,7 +134,7 @@ Architecture: iphoneos-arm64
 Version: 2.8.43
 Installed-Size: 7564
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64.deb
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64.deb
 Size: 2911080
 MD5sum: cb495895501e5badd5860720bcdfacb4
 SHA1: 377d2b2a727a101af2be499eb31cf534daa0f363
@@ -155,7 +155,7 @@ Version: 2.8.43
 Installed-Size: 7549
 Pre-Depends: rootless-compat(>= 0.9)
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64e.deb
+Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43_iphoneos-arm64e.deb
 Size: 2931116
 MD5sum: a116f192096e74498e82644925338e2a
 SHA1: d4b2ae6a873c04c822542713f153538644251532
