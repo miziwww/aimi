@@ -110,14 +110,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm64
-Version: 1.0.15-clean1
+Version: 1.0.15-clean2
 Installed-Size: 1824
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64_rootless.deb
-Size: 464406
-MD5sum: 638230ce7cf2f2550ec84097b90dfd89
-SHA1: 88b69b69b75239c05c64c1a727c396d866128ccb
-SHA256: 9b84aed02c7a61a8b7c7c532a0ed5a03d4e1e85135310474af9b07e0dfe3e6d7
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean2_iphoneos-arm64_rootless.deb
+Size: 465290
+MD5sum: 68c35273685acb94af144b81ba498e13
+SHA1: b9309d825750c8911314eadd90d753ea852cc039
+SHA256: 27170d514f28dad409705a560f7e0911b1a6fb791b5dfbed34f65efb0060d931
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
@@ -129,14 +129,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm64e
-Version: 1.0.15-clean1
+Version: 1.0.15-clean2
 Installed-Size: 1856
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm64e_roothide.deb
-Size: 466302
-MD5sum: 707542be632a6330b65c3e6949badc3e
-SHA1: d48855bcb147b8b6e4e803fd41d9705bd616128b
-SHA256: 2c17fc142a60b65355b339b43d0235ff378c025891a2d5dedae138517a4200b4
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean2_iphoneos-arm64e_roothide.deb
+Size: 466186
+MD5sum: d6ac3198349b9e8c4a99ca65061bf562
+SHA1: dad9150e00acd5e7b360e8f56590de4e07264898
+SHA256: c820278f42d49f3b4a3ce8a10ea67c0418119739a9328cddaf26d15cc50ba32a
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
@@ -148,11 +148,11 @@ Section: Tweaks
 Depends: firmware (>= 13.0), mobilesubstrate | ellekit, curl
 Conflicts: com.momo.api-lite, com.mochat.tweak
 Architecture: iphoneos-arm
-Version: 1.0.15-clean1
+Version: 1.0.15-clean2
 Installed-Size: 1856
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/aimi-icon.png
-Filename: debs/icu.iillu.moaudio.local_1.0.15-clean1_iphoneos-arm_rootful.deb
-Size: 469810
-MD5sum: fe40bdf175ac51160d02d34064ffce53
-SHA1: a4467ba0dffc81e66ac3f79e792e1095f4d99c1f
-SHA256: 57098386fbf6248c21d7aadecc504dc8c3e931df1c72b428d0073b6666f78c31
+Filename: debs/icu.iillu.moaudio.local_1.0.15-clean2_iphoneos-arm_rootful.deb
+Size: 470016
+MD5sum: a0fd83d21f4faf7aebf31e06110dc93d
+SHA1: 63771b9b313bc0246713b359d88a8a898fc8c71e
+SHA256: c87e61a7ffe8bfd56ccd27a0ee1772e9ffccd57363cb1d747925e09514b4bcc4
