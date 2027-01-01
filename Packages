@@ -6,14 +6,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.19
-Installed-Size: 420
+Version: 0.1.24
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.19_iphoneos-arm.deb
-Size: 77050
-MD5sum: ae03d26d1630292e935e838db239ecd8
-SHA1: efe7a326303650129b920a421c468dc5874c62bc
-SHA256: 4299fdce9817b2be6aa7466403e3448a599759cafdf6e5debddd00bb3a766cd6
+Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm.deb
+Size: 93220
+MD5sum: cbce5d8a2d0b7854cd80dcdb7c59aa35
+SHA1: 5d38a99b58b85f6aa8620d1c906272f538088d55
+SHA256: e0eb2f46af3b866dc593df80c9a3c2f822a688935260fcaf95276e62a2aa5069
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -23,14 +23,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.19
-Installed-Size: 420
+Version: 0.1.24
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.19_iphoneos-arm64.deb
-Size: 77008
-MD5sum: ba02c84441f628db0e8154d7647cdbd1
-SHA1: 996572d4d4ac1052a69b342075e8563aac7450e7
-SHA256: 2aa726e512b763c77ed60dda2a2c7055d95392c6b4a27e54381f6c08e2d98db4
+Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm64.deb
+Size: 93570
+MD5sum: 289218435b2c61ee20c3f75bb8d3dd2d
+SHA1: bce8ebddbc5161cf37488e5cdf4cf3c67fdcb145
+SHA256: 6da5e734e2a00f0ce167f24cd8dd7a8350f66606021bd8316e8a62e621bf43f5
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -40,14 +40,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.19
-Installed-Size: 420
+Version: 0.1.24
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.19_iphoneos-arm64e.deb
-Size: 76674
-MD5sum: 1a8f297933518605d34eaa92acfa67f0
-SHA1: 652db5521fd0230ecaeb1faa99fc9b0bd65805f2
-SHA256: 10bc15346d4eb8606095c97d9c9123dfd9555647b79954ecdea2714bd38791d2
+Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm64e.deb
+Size: 93348
+MD5sum: bdf00eb32c099063c25165e111c0bfb3
+SHA1: d0ccec25e2d160703ce1398285b879c4be4f2391
+SHA256: 3d09a5c8bbdd3a8a3a8f3b1ed3457cfe623560d177f6c1f76a1a19e35ef54321
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -57,14 +57,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.16
-Installed-Size: 388
+Version: 0.1.21
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.16_iphoneos-arm.deb
-Size: 75072
-MD5sum: 89074a01342da4fa17066aa27a886851
-SHA1: 099d35127f374c4391c3d1269d8c37645edbd978
-SHA256: c556aa2ded1502c4795cef9c50147de4ab7a2917546697c7ee140765632a3b59
+Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm.deb
+Size: 90432
+MD5sum: c085544e1fbdae7a8dce589c1144b428
+SHA1: 62b33fd3c1afbc1bf86769fe2f74c12f2c90d133
+SHA256: 8e0c44908c78f8535a020351b89e6d46fcb3b741256e6bb8f2bcce9f83251ff9
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -74,14 +74,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.16
-Installed-Size: 388
+Version: 0.1.21
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.16_iphoneos-arm64.deb
-Size: 75152
-MD5sum: 3cd8b8a0bf8bc3bc0849b5b871e817b2
-SHA1: 4e774d5fa55c682e6c747e30d1d0976d50ff6a4a
-SHA256: e8fba924072f0a06d8341017bbad67e7bf007b8100e5bb158eea5f7d4a89c25e
+Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm64.deb
+Size: 90554
+MD5sum: 93e2d7e3f96d98e593417e1941b42e37
+SHA1: 727ec067d3ce5e83cb78fe7e605cd5801b24d9d4
+SHA256: c4e5f3f8a180ee1c91a14022e67c5abb9e667831ed4a3c09807cbe26b8681801
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -91,75 +91,177 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.16
-Installed-Size: 388
+Version: 0.1.21
+Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.16_iphoneos-arm64e.deb
-Size: 74928
-MD5sum: 7e172109d5835ea74a1b26af28097780
-SHA1: 1a1f31bfda97ab88b5621296898196b139c81383
-SHA256: 027da28e5e44eed3cf96a96c4b68aac851d1bf2b8ea45fe95eca23ceb2bf4d6d
+Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm64e.deb
+Size: 90656
+MD5sum: 0e3bda632ae88724bb09965159dbba0e
+SHA1: 786cd24252e78c78bc4f92b9c0191af57351ba40
+SHA256: 3b182a30dda2088eec3028588eeed23e0d044635b5529c27f3d23d8ed05bf5d5
+
+Package: com.sanjianke.momogate
+Name: 墨声 · 陌陌版授权
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: 三剑客语音
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm
+Version: 0.2.0
+Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm.deb
+Size: 23932
+MD5sum: edc7e99e6b2294f989c00fd0e7373572
+SHA1: 4710c9acfa7810496a9c5e247073cab9926032b5
+SHA256: cb1b17792cefbbec535cc1efb7be91957cfb0cb810c8130a656787e95710f61b
+
+Package: com.sanjianke.momogate
+Name: 墨声 · 陌陌版授权
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: 三剑客语音
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm64.deb
+Size: 23924
+MD5sum: b8dc74bfc38692ed3ca160a125779271
+SHA1: 87a9c2fd89f6f8468dd19bdb3f806d8e614a8156
+SHA256: 2f755f0a741f6835c00a0a423653329eafa9cbaa5a3bc5f056f0b7ecf6abad84
+
+Package: com.sanjianke.momogate
+Name: 墨声 · 陌陌版授权
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: 三剑客语音
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 220
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm64e.deb
+Size: 23880
+MD5sum: 202a6027eb44abf5ed38be81c141f6ae
+SHA1: 4ee4879d11c67e553ce1b43ea9efce18724fbba2
+SHA256: 21bd264c1b8928cb077370d4f1c0c897de9bdedd3495c37446c7b11e949af2f1
 
 Package: com.sanjianke.wanji
-Name: 三剑客玩机
-Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Name: 三剑客改机
+Description: 三剑客改机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
 Maintainer: 三剑客
 Author: 三剑客
 Section: 三剑客改机
-Depends: firmware (>= 12.0), mobilesubstrate
+Depends: firmware (>= 12.0), mobilesubstrate, com.sanjianke.wanjigate (>= 0.1.0)
 Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm
-Version: 2.8.43.4
+Version: 2.8.43.6
 Installed-Size: 7638
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.4_iphoneos-arm.deb
-Size: 2920200
-MD5sum: 6d4ad2e8121a75ca865201bda9ad37e0
-SHA1: 720a15c483c8500f210a3fffbeeab8bc7a17f1c7
-SHA256: 73a13b41e8d6278fd8c60782b6c247353b59d4448bd9ed6162ea99ac666e8803
+Filename: debs/com.sanjianke.wanji_2.8.43.6_iphoneos-arm.deb
+Size: 2921292
+MD5sum: f720c26ba61178685853bb0dfc776e5f
+SHA1: 72fc757f0f8f0765723ec15d3d1725f6e772aa53
+SHA256: 4f7642e54fbbf228c4c31e3e27555f35d48a83b4ab9c35177d89a1ecc5cff43d
 
 Package: com.sanjianke.wanji
-Name: 三剑客玩机
-Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Name: 三剑客改机
+Description: 三剑客改机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
 Maintainer: 三剑客
 Author: 三剑客
 Section: 三剑客改机
-Depends: firmware (>= 12.0), mobilesubstrate
+Depends: firmware (>= 12.0), mobilesubstrate, com.sanjianke.wanjigate (>= 0.1.0)
 Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm64
-Version: 2.8.43.4
+Version: 2.8.43.6
 Installed-Size: 7564
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.4_iphoneos-arm64.deb
-Size: 2912188
-MD5sum: 61ba4de4f85e5ba6e5724d71e2daa41a
-SHA1: a3a641504b64b04fa22abd245263413e75871a63
-SHA256: c0170f96aa206bb912633ad7b6a7559529b1c010e694bdc844c34eaa83327976
+Filename: debs/com.sanjianke.wanji_2.8.43.6_iphoneos-arm64.deb
+Size: 2912004
+MD5sum: 7888ec0885dbd3371c58a71b1ba8a51a
+SHA1: 504f82ea824e5b453210dbffc795c785130c88f9
+SHA256: 9f51fb17b815aa663898b63bde48c0917be7ffdbc0a734bb458574b9cae619ef
 
 Package: com.sanjianke.wanji
-Name: 三剑客玩机
-Description: 三剑客玩机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
+Name: 三剑客改机
+Description: 三剑客改机：地图选点定位伪装、一键新机、越狱环境伪装、网络伪装、一键双清与全息备份、数美防护清洗、外接键盘软键盘开关、剪贴板隔离、CAID/字节APM伪装、账号档案一键切换。
 Maintainer: 三剑客
 Author: 三剑客
 Section: 三剑客改机
-Depends: firmware (>= 12.0), mobilesubstrate
+Depends: firmware (>= 12.0), mobilesubstrate, com.sanjianke.wanjigate (>= 0.1.0)
 Conflicts: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest, com.doubao.fakeloc.soulpro
 Replaces: com.doubao.fakeloc.soul, com.doubao.fakeloc.soul-classic, com.doubao.fakeloc.latest (<< 2.8), com.doubao.fakeloc.soulpro (<< 2.8)
 Provides: com.doubao.fakeloc.latest
 Architecture: iphoneos-arm64e
-Version: 2.8.43.4
+Version: 2.8.43.6
 Installed-Size: 7549
 Pre-Depends: rootless-compat(>= 0.9)
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/debs/com.sanjianke.wanji_2.8.43.4_iphoneos-arm64e.deb
-Size: 2924540
-MD5sum: d6dc5210f3db25f751449d19d25072f3
-SHA1: 38a53abd06ca0d6b7d3f456671bb3db8ad909fe3
-SHA256: 17b7aaa6b4991efbf25fead9d5fc3c4c063bc592d05f8576191e79c21b029421
+Filename: debs/com.sanjianke.wanji_2.8.43.6_iphoneos-arm64e.deb
+Size: 2925952
+MD5sum: 2a3310e5a26fa2eb4b3654ad5552ebf4
+SHA1: 584ffdc85d36570030b941eb50be5ce3981ff261
+SHA256: c69e64383bafd5eca2eb980bcc77dd1e27ad792c1ac42089b3b34867045b6a5e
+
+Package: com.sanjianke.wanjigate
+Name: 三剑客改机 · 卡密授权
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm
+Version: 0.1.0
+Installed-Size: 252
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm.deb
+Size: 27686
+MD5sum: 32f00454388f28cbe84d0c03d85d507b
+SHA1: c6af50bb6564e9de061d4537157cff5a1917b793
+SHA256: 888baa90ec59beb965e96039bd0616b5b74c2753c1eb4dc3e4d87fa9c7649c81
+
+Package: com.sanjianke.wanjigate
+Name: 三剑客改机 · 卡密授权
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 252
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm64.deb
+Size: 27846
+MD5sum: f206eb4047a32d66dc7a776292b71c25
+SHA1: 2e96baea8384584c3d33750615a239ed34d37a56
+SHA256: de1c58e3df9b08205064f9bba0b2122fc913d2bbe485cb1c0209deeb737d95b6
+
+Package: com.sanjianke.wanjigate
+Name: 三剑客改机 · 卡密授权
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Maintainer: 三剑客玩机
+Author: 三剑客玩机
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Installed-Size: 252
+Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
+Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm64e.deb
+Size: 27776
+MD5sum: e84680151aca9bd484c1eddfa8019c78
+SHA1: 6433271b45da27ec570fe5c1294d475c7d6a6803
+SHA256: 10eaf7ffd2ecc83b3ba95287fae25bb867ed61998e2306616a9a7e47081baa84
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
