@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 三剑客玩机 · 三剑客改机 / 三剑客语音（陌陌 / Soul / 小红书） · 联系方式土豆🥔：haikou9
-Date: Sat, 02 Jan 2027 09:06:48 UTC
+Date: Sat, 02 Jan 2027 09:47:46 UTC
 MD5Sum:
- 1a79652c68954e993c1608769a7d3b4e 15572 Packages
- 42ec58bee60f8da770b3f87a550782d1 3564 Packages.gz
+ 50927d3607aeefa307aa7a7fa886f2a6 15572 Packages
+ ee1c0c094cf576df5cb2a4af99810b55 3554 Packages.gz
 SHA1:
- e716d09074e85cc0287bb9b7880749607ea42254 15572 Packages
- a8cd56f5182b4f499afb7361182aa406f4b6ca7a 3564 Packages.gz
+ 722d92203c8dc31af738887905270814275aceec 15572 Packages
+ d1fa200919c16dd43cfa8cb9c501d030a227a419 3554 Packages.gz
 SHA256:
- 901485eb1aa08cc6e6548ccfb9ffdd9021d81c07251c96bffa9e48152c19462c 15572 Packages
- 291a38a8d06db041666248e74373a0b2cb65445c21a5035c189394c6870e5d8e 3564 Packages.gz
+ f4c13cbed3cb1580d808077420d7d250fe5581047de4cff9d7e8dd5bc41b8f47 15572 Packages
+ 3d3c29d6d90577b81f138c8096ae84b0a05898cb11228723e9dba0daa80e2a4c 3554 Packages.gz
