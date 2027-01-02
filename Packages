@@ -6,14 +6,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.25
+Version: 0.1.26
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm.deb
-Size: 93302
-MD5sum: 944c21a8f6559b69ef73ce392ebcc04c
-SHA1: 8b3ffdf782e1113b6c1877f9a068ec1ffff38104
-SHA256: 7a9387605d1bfe3282b476f19203c31e18ecf816a165f20cd117f63a4dbc972a
+Filename: debs/com.moyao.soulvoice_0.1.26_iphoneos-arm.deb
+Size: 95888
+MD5sum: ea8876e2b161a525a27e35d457faebfe
+SHA1: 224b5192274da23e1bf4cdb146c83d5459d75bbf
+SHA256: 3aa03ca288259e26ac3f1e74770691ae70a844e208895a37a5330f61cb3a2c00
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -23,14 +23,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.25
+Version: 0.1.26
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm64.deb
-Size: 93356
-MD5sum: 07ff733e3b20950494e61426606fe1fc
-SHA1: fd39f453291d6adc0153269a93e8b920b3bbfc79
-SHA256: 33d4f5a81f0a7ec5ff16d14bdb8ec85f388dbc7af9c5ad9014944934d08f0ac7
+Filename: debs/com.moyao.soulvoice_0.1.26_iphoneos-arm64.deb
+Size: 95946
+MD5sum: 5ed636854b20312705b4f220140e21b5
+SHA1: 31e530bb45a756f75f89f5c4f9388dc7047484bf
+SHA256: 294ac6bf3e0011befc8c74ead17b4f02b0b70772efeafe742741e94b70e4f509
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -40,14 +40,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.25
+Version: 0.1.26
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm64e.deb
-Size: 93288
-MD5sum: ad1bf5fd98c7601b565f567f26d8de7d
-SHA1: c0d70db0c3dad3c9147a998d58b9e7e901822980
-SHA256: dfaa3c7bb29b53ad8fdf675c42a9de762fc7f5ef1190ce3fbbf3addaaf4aeb00
+Filename: debs/com.moyao.soulvoice_0.1.26_iphoneos-arm64e.deb
+Size: 95886
+MD5sum: 46274860a1c247a5173cb5e591042517
+SHA1: 20020cf7726fcf07dbeec1d869e80345b70cc1f5
+SHA256: 1a99502da365387e51761c6313277a13fc7c53bfa2cc8db607ddc638fef1760e
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -57,14 +57,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.22
+Version: 0.1.23
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm.deb
-Size: 90726
-MD5sum: 93d0422ef95d147a503011a5e46100f0
-SHA1: 2b5f70a403e64e4dfe1d14e6516e440c8561fdb1
-SHA256: cb37bb521c8dbd87b4cb70a7d93f78b2b0fa9eb3546d9e4ae065973b428bffc9
+Filename: debs/com.moyao.xhsvoice_0.1.23_iphoneos-arm.deb
+Size: 92826
+MD5sum: 5b4851a30cd1bbfbd8ffb5f3e808bc2d
+SHA1: 181e47ec8fcd0175286be23a8283eb65f55158f5
+SHA256: 472093616c6f2d026faa89f0c31a574acb053de68d3dfc44b40108274d2c0e83
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -74,14 +74,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.22
+Version: 0.1.23
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm64.deb
-Size: 90470
-MD5sum: 68faced4e97523b9ba8b3079033926ce
-SHA1: ad821735bfd1a06931dca4e47b722da6ddda426e
-SHA256: 804468dc9c99f8f8c8374fa51af56a05109565e4d99b746dee655c6ee1d6c187
+Filename: debs/com.moyao.xhsvoice_0.1.23_iphoneos-arm64.deb
+Size: 92848
+MD5sum: 0559bdd778227040b4810a7f8ba115e0
+SHA1: 3fa06f44af271b85d37677d5070597de777a0a33
+SHA256: a2c8ff3163e0711baaa301cfa7db7c078d70a9d18797ca096509105911a5dc52
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -91,14 +91,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.22
+Version: 0.1.23
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm64e.deb
-Size: 90562
-MD5sum: bd6f6b1d093996490b9120076a67b315
-SHA1: 8f29aec424bcfb4c20437e7adaa5c61aaf812223
-SHA256: 70cfb71c7d730a39f8e6718aa6ee9cfefe147b891802be25117198a02c09d9c7
+Filename: debs/com.moyao.xhsvoice_0.1.23_iphoneos-arm64e.deb
+Size: 92784
+MD5sum: 91e5978d365193c1711e23dcd0d415ec
+SHA1: dfca5e347e62fafd0f3c977ca4ba3f35b1d39f32
+SHA256: feaa6512de9e88bbce409996ab6908dd74d23af157cf0dfa05561b833616f89c
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
@@ -112,10 +112,10 @@ Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm.deb
-Size: 23872
-MD5sum: 02f4fa1382eb63067128673852d6fa12
-SHA1: e04da1b39380ccd625e4af76c1378ad23be5d83e
-SHA256: b30de18bab110fa55d4ec7dd9062f22a12a25a23f55cf63d40b17109af92360d
+Size: 23820
+MD5sum: dccf36a83426431f11855265b4bb6dc7
+SHA1: 3dc790a871a576585a06d991ccf956e9b78e0762
+SHA256: 901d422360c6c5c41b6e93ccc14c2d723b1881e277d761e4c781c1ce4491e0b6
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
@@ -129,10 +129,10 @@ Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm64.deb
-Size: 23904
-MD5sum: 2a1d6a208886646e4ea597e62d4fd475
-SHA1: 7b8614c7bd967ad6768696b3865ddea21ace410e
-SHA256: 70878749373c2d391f6b28ab7d569bdb1778f1b28e909d21e66a899300a3bb98
+Size: 23910
+MD5sum: 939d8f3ad935d18abcf587aa96502e79
+SHA1: d46f6c61fbe8829c3f3e54d23685af9f317cfcec
+SHA256: 197e4dd72a2ba03269136bca1bb31a7ac42b07440beb09ff26d9c0804cd61cd7
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
@@ -146,10 +146,10 @@ Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm64e.deb
-Size: 23854
-MD5sum: e974dee63ba06fc2bf54485354e8bfcb
-SHA1: cb2517a3f8f370c2bdbf74fdbe9748fd7838f439
-SHA256: 3e28dc8aff91a7a4ba48c5ba6731fd153c58ecab558828a516de6ac6740dd008
+Size: 23860
+MD5sum: 7132a9166e03f3520048a995341581b4
+SHA1: ccc49765210ab4a54c106ede71aa4b7cad3028d5
+SHA256: 0d6a995ac22917aaf1265979cf73730b1844aec6b4c495da84a087d27489f7ed
 
 Package: com.sanjianke.wanji
 Name: 三剑客改机
@@ -224,10 +224,10 @@ Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm.deb
-Size: 27676
-MD5sum: 02eca38f94948da914942ec84dfa4e4f
-SHA1: c56c7395bc2c7c97cd4d3c2ff2fa7081ea98181a
-SHA256: ab6caf090b1e817a8c8bd5f0a468d0e15f1e570050ad492980b516abbad686cd
+Size: 27750
+MD5sum: ef8c46ab7600a450adf49eaedfffeabc
+SHA1: 328cf50207c69c9172c6a6fa764a050189d60a5d
+SHA256: c86c40daadce75923f907c8235ee1e5d7caa87227e7bf52a14fa0ad48f5bbd30
 
 Package: com.sanjianke.wanjigate
 Name: Zroani
@@ -241,10 +241,10 @@ Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm64.deb
-Size: 27790
-MD5sum: 52c1a506cd6c3bd49948769000d61af2
-SHA1: 187febfa34052dacfbee684e76d481b4bb546c65
-SHA256: 188e85897ba1df4073dd6042a6d32e5292fdcabb4151bde4d8185c59fd941eaa
+Size: 27894
+MD5sum: 45f4ddb31b5ada24df91d92cef50b5ac
+SHA1: 6d2db5efdb8e7ffee39c32e60b4104b9340cc6ab
+SHA256: f29c73358e71e023f0ac552c2a4ff19685e1ab398e430607e8a3236d7a512283
 
 Package: com.sanjianke.wanjigate
 Name: Zroani
@@ -258,10 +258,10 @@ Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
 Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm64e.deb
-Size: 27790
-MD5sum: 4046e438df37f4d932905d5e067abc32
-SHA1: 64fefb6940e265c1a543451da888c91f8d2a6f16
-SHA256: 9dc59417cda097eb760e097a2b7dc0a94965cc369570ccbf6f018b4b907110f3
+Size: 27764
+MD5sum: 186b777b4250ef93d9c3c77c27527a53
+SHA1: a28bbeff4bcacc33dc960500406378cd7c9ca95a
+SHA256: e11a983dedd4a773d848b825c36e9a2ff3053cc2a6d581be4c787fe1058948d6
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
