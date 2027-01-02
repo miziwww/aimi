@@ -6,14 +6,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.24
+Version: 0.1.25
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm.deb
-Size: 93220
-MD5sum: cbce5d8a2d0b7854cd80dcdb7c59aa35
-SHA1: 5d38a99b58b85f6aa8620d1c906272f538088d55
-SHA256: e0eb2f46af3b866dc593df80c9a3c2f822a688935260fcaf95276e62a2aa5069
+Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm.deb
+Size: 93302
+MD5sum: 944c21a8f6559b69ef73ce392ebcc04c
+SHA1: 8b3ffdf782e1113b6c1877f9a068ec1ffff38104
+SHA256: 7a9387605d1bfe3282b476f19203c31e18ecf816a165f20cd117f63a4dbc972a
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -23,14 +23,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.24
+Version: 0.1.25
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm64.deb
-Size: 93570
-MD5sum: 289218435b2c61ee20c3f75bb8d3dd2d
-SHA1: bce8ebddbc5161cf37488e5cdf4cf3c67fdcb145
-SHA256: 6da5e734e2a00f0ce167f24cd8dd7a8350f66606021bd8316e8a62e621bf43f5
+Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm64.deb
+Size: 93356
+MD5sum: 07ff733e3b20950494e61426606fe1fc
+SHA1: fd39f453291d6adc0153269a93e8b920b3bbfc79
+SHA256: 33d4f5a81f0a7ec5ff16d14bdb8ec85f388dbc7af9c5ad9014944934d08f0ac7
 
 Package: com.moyao.soulvoice
 Name: 墨声 · Soul版
@@ -40,14 +40,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.24
+Version: 0.1.25
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.soulvoice_0.1.24_iphoneos-arm64e.deb
-Size: 93348
-MD5sum: bdf00eb32c099063c25165e111c0bfb3
-SHA1: d0ccec25e2d160703ce1398285b879c4be4f2391
-SHA256: 3d09a5c8bbdd3a8a3a8f3b1ed3457cfe623560d177f6c1f76a1a19e35ef54321
+Filename: debs/com.moyao.soulvoice_0.1.25_iphoneos-arm64e.deb
+Size: 93288
+MD5sum: ad1bf5fd98c7601b565f567f26d8de7d
+SHA1: c0d70db0c3dad3c9147a998d58b9e7e901822980
+SHA256: dfaa3c7bb29b53ad8fdf675c42a9de762fc7f5ef1190ce3fbbf3addaaf4aeb00
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -57,14 +57,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.21
+Version: 0.1.22
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm.deb
-Size: 90432
-MD5sum: c085544e1fbdae7a8dce589c1144b428
-SHA1: 62b33fd3c1afbc1bf86769fe2f74c12f2c90d133
-SHA256: 8e0c44908c78f8535a020351b89e6d46fcb3b741256e6bb8f2bcce9f83251ff9
+Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm.deb
+Size: 90726
+MD5sum: 93d0422ef95d147a503011a5e46100f0
+SHA1: 2b5f70a403e64e4dfe1d14e6516e440c8561fdb1
+SHA256: cb37bb521c8dbd87b4cb70a7d93f78b2b0fa9eb3546d9e4ae065973b428bffc9
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -74,14 +74,14 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.21
+Version: 0.1.22
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm64.deb
-Size: 90554
-MD5sum: 93e2d7e3f96d98e593417e1941b42e37
-SHA1: 727ec067d3ce5e83cb78fe7e605cd5801b24d9d4
-SHA256: c4e5f3f8a180ee1c91a14022e67c5abb9e667831ed4a3c09807cbe26b8681801
+Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm64.deb
+Size: 90470
+MD5sum: 68faced4e97523b9ba8b3079033926ce
+SHA1: ad821735bfd1a06931dca4e47b722da6ddda426e
+SHA256: 804468dc9c99f8f8c8374fa51af56a05109565e4d99b746dee655c6ee1d6c187
 
 Package: com.moyao.xhsvoice
 Name: 墨声 · 小红书版
@@ -91,65 +91,65 @@ Author: MoVoice
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.21
+Version: 0.1.22
 Installed-Size: 452
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.moyao.xhsvoice_0.1.21_iphoneos-arm64e.deb
-Size: 90656
-MD5sum: 0e3bda632ae88724bb09965159dbba0e
-SHA1: 786cd24252e78c78bc4f92b9c0191af57351ba40
-SHA256: 3b182a30dda2088eec3028588eeed23e0d044635b5529c27f3d23d8ed05bf5d5
+Filename: debs/com.moyao.xhsvoice_0.1.22_iphoneos-arm64e.deb
+Size: 90562
+MD5sum: bd6f6b1d093996490b9120076a67b315
+SHA1: 8f29aec424bcfb4c20437e7adaa5c61aaf812223
+SHA256: 70cfb71c7d730a39f8e6718aa6ee9cfefe147b891802be25117198a02c09d9c7
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
-Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.2.0
+Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm.deb
-Size: 23932
-MD5sum: edc7e99e6b2294f989c00fd0e7373572
-SHA1: 4710c9acfa7810496a9c5e247073cab9926032b5
-SHA256: cb1b17792cefbbec535cc1efb7be91957cfb0cb810c8130a656787e95710f61b
+Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm.deb
+Size: 23872
+MD5sum: 02f4fa1382eb63067128673852d6fa12
+SHA1: e04da1b39380ccd625e4af76c1378ad23be5d83e
+SHA256: b30de18bab110fa55d4ec7dd9062f22a12a25a23f55cf63d40b17109af92360d
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
-Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.2.0
+Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm64.deb
-Size: 23924
-MD5sum: b8dc74bfc38692ed3ca160a125779271
-SHA1: 87a9c2fd89f6f8468dd19bdb3f806d8e614a8156
-SHA256: 2f755f0a741f6835c00a0a423653329eafa9cbaa5a3bc5f056f0b7ecf6abad84
+Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm64.deb
+Size: 23904
+MD5sum: 2a1d6a208886646e4ea597e62d4fd475
+SHA1: 7b8614c7bd967ad6768696b3865ddea21ace410e
+SHA256: 70878749373c2d391f6b28ab7d569bdb1778f1b28e909d21e66a899300a3bb98
 
 Package: com.sanjianke.momogate
 Name: Rrbukw
-Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客玩机 · 陌陌语音插件（MoAudio）卡密授权层（轻量版）：不拦截陌陌 App，仅限制语音功能——未激活或过期时触发词按普通文字发送、点击悬浮球弹出卡密激活窗口；激活后自动恢复语音。一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: 三剑客语音
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.2.0
+Version: 0.2.1
 Installed-Size: 220
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.momogate_0.2.0_iphoneos-arm64e.deb
-Size: 23880
-MD5sum: 202a6027eb44abf5ed38be81c141f6ae
-SHA1: 4ee4879d11c67e553ce1b43ea9efce18724fbba2
-SHA256: 21bd264c1b8928cb077370d4f1c0c897de9bdedd3495c37446c7b11e949af2f1
+Filename: debs/com.sanjianke.momogate_0.2.1_iphoneos-arm64e.deb
+Size: 23854
+MD5sum: e974dee63ba06fc2bf54485354e8bfcb
+SHA1: cb2517a3f8f370c2bdbf74fdbe9748fd7838f439
+SHA256: 3e28dc8aff91a7a4ba48c5ba6731fd153c58ecab558828a516de6ac6740dd008
 
 Package: com.sanjianke.wanji
 Name: 三剑客改机
@@ -214,54 +214,54 @@ SHA256: c69e64383bafd5eca2eb980bcc77dd1e27ad792c1ac42089b3b34867045b6a5e
 
 Package: com.sanjianke.wanjigate
 Name: Zroani
-Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm
-Version: 0.1.0
+Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm.deb
-Size: 27686
-MD5sum: 32f00454388f28cbe84d0c03d85d507b
-SHA1: c6af50bb6564e9de061d4537157cff5a1917b793
-SHA256: 888baa90ec59beb965e96039bd0616b5b74c2753c1eb4dc3e4d87fa9c7649c81
+Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm.deb
+Size: 27676
+MD5sum: 02eca38f94948da914942ec84dfa4e4f
+SHA1: c56c7395bc2c7c97cd4d3c2ff2fa7081ea98181a
+SHA256: ab6caf090b1e817a8c8bd5f0a468d0e15f1e570050ad492980b516abbad686cd
 
 Package: com.sanjianke.wanjigate
 Name: Zroani
-Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64
-Version: 0.1.0
+Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm64.deb
-Size: 27846
-MD5sum: f206eb4047a32d66dc7a776292b71c25
-SHA1: 2e96baea8384584c3d33750615a239ed34d37a56
-SHA256: de1c58e3df9b08205064f9bba0b2122fc913d2bbe485cb1c0209deeb737d95b6
+Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm64.deb
+Size: 27790
+MD5sum: 52c1a506cd6c3bd49948769000d61af2
+SHA1: 187febfa34052dacfbee684e76d481b4bb546c65
+SHA256: 188e85897ba1df4073dd6042a6d32e5292fdcabb4151bde4d8185c59fd941eaa
 
 Package: com.sanjianke.wanjigate
 Name: Zroani
-Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式 QQ：909211005。
+Description: 三剑客改机（com.doubao.fakeloc）卡密授权层：未激活或过期时显示全屏激活界面，输入卡密激活后放行进入三剑客改机；一卡一机，首次激活开始计时，联系方式土豆🥔：haikou9。
 Maintainer: 三剑客玩机
 Author: 三剑客玩机
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 Architecture: iphoneos-arm64e
-Version: 0.1.0
+Version: 0.1.1
 Installed-Size: 252
 Icon: https://cdn.jsdelivr.net/gh/miziwww/aimi@main/assets/sanjianke-icon.png
-Filename: debs/com.sanjianke.wanjigate_0.1.0_iphoneos-arm64e.deb
-Size: 27776
-MD5sum: e84680151aca9bd484c1eddfa8019c78
-SHA1: 6433271b45da27ec570fe5c1294d475c7d6a6803
-SHA256: 10eaf7ffd2ecc83b3ba95287fae25bb867ed61998e2306616a9a7e47081baa84
+Filename: debs/com.sanjianke.wanjigate_0.1.1_iphoneos-arm64e.deb
+Size: 27790
+MD5sum: 4046e438df37f4d932905d5e067abc32
+SHA1: 64fefb6940e265c1a543451da888c91f8d2a6f16
+SHA256: 9dc59417cda097eb760e097a2b7dc0a94965cc369570ccbf6f018b4b907110f3
 
 Package: icu.iillu.moaudio.local
 Name: 墨声 · 陌陌版
